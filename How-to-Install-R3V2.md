@@ -12,6 +12,9 @@ To use it with all features, is recommended you using Windows, since PC version 
 - Extract NW contents inside clone folder
 - Run <code>nw.exe</code>
 
+This video shows how to install R3V2 on windows with more details:<br>
+[YouTube: How to Setup R3V2](https://www.youtube.com/watch?v=s6xdwc72L4U)
+
 ### Linux
 This process is almost the same for windows!
 What differs - To run R3V2:
