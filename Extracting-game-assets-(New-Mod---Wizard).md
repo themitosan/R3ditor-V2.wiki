@@ -28,4 +28,5 @@ If everything goes well, It will change to an loading screen and will extract al
 You can change how R3V2 extracts the game by checking some options You can see what they does by hovering them.<br>
 Tip: It's recommended leaving all settings above as it is - This will avoid some issues (Like <code>Rofs11.dat</code> extraction)
 
-#### <i><u>Quick note: This wiki may change over time - since this tool still on development.</u></i>
+#### Quick note
+<i><u>This wiki may change over time - since this tool still on development.</u></i>
