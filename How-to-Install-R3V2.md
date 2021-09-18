@@ -6,14 +6,29 @@ To use it with all features, is recommended you using Windows, since PC version 
 #### Stable Version <i>(Compiled)</i><br>
 - You can download it from <a href="https://themitosan.github.io/" target="_blank" title="Click here to visit TheMitoSan's Website">TheMitoSan's Website</a> and install as a regular software. By far this is the easiest way to install R3V2 on windows!<br>
 
-#### Developer Version <i>(With latest fixes and experimental features)</i><br>
-- Clone this repository
-- Download NW.js version 0.38.4 [ <a title="x86 Version - Click here to download" href="https://dl.nwjs.io/v0.38.4/nwjs-sdk-v0.38.4-win-ia32.zip" target="_blank">x86 / 32 Bits</a> or <a title="x64 Version - Click here to download" target="_blank" href="https://dl.nwjs.io/v0.38.4/nwjs-sdk-v0.38.4-win-x64.zip">x64 / 64 Bits</a> ]
-- Extract NW contents inside clone folder
-- Run <code>nw.exe</code>
+#### Using NW.js - Compiling <code>node_modules</code>
+* Clone this repository
+* Rename <code>nw_package.json</code> to <code>package.json</code>
+* Open <code>cmd</code> on this location, run <code>npm install</code> and wait! <i>(This process may take a while)</i>
+* Extract <code>memoryjs</code> folder from "nw_easyinstall.zip" inside <code>node_modules</code>
+* Run <code>npm start</code>
+
+#### Using NW.js - Easy Install
+* Clone this repository
+* Extract all contents from "nw_easyinstall.zip" where "nw_package.json" is located
+* Download <a href="https://dl.nwjs.io/v0.38.4/" target="_blank">NW.js 0.38.4</a> and extract it where "nw_package.json" is located 
+* Rename "nw_easyinstall_package.json" to "package.json"
+* Run <code>nw.exe</code>
+
+#### Using Electron
+* Clone this repository
+* Rename <code>electron_package.json</code> to <code>package.json</code>
+* Open <code>cmd</code>, run <code>npm install</code> and wait! (Make sure to have VS 2017 installed - otherwise it will fail!)
+* Run <code>npm start</code>
 
 This video shows how to install R3V2 on windows with more details:<br>
-[YouTube: How to Setup R3V2](https://www.youtube.com/watch?v=s6xdwc72L4U)
+[YouTube: How to Setup R3V2](https://www.youtube.com/watch?v=s6xdwc72L4U)<br><br>
+_<sup>PS: A new video is being created teaching how to install using new methods!</sup>_
 
 ### Linux
 This process is almost the same for windows!
